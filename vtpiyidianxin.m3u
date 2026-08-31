@@ -494,7 +494,7 @@ https://cdn.qd.je/163189/ccm
 https://cdn.qd.je/163189/ccm2
 #EXTINF:-1 tvg-id="天映新加坡" tvg-name="天映新加坡" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/typd.png" group-title="港·澳·海外",天映新加坡
 https://cdn.qd.je/163189/typd
-#EXTINF:-1 tvg-id="天映馬來西亞" tvg-name="天映馬來西亞" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/typd.png" group-title="港·澳·海外",天映馬來西亞
+#EXTINF:-1 tvg-id="天映马来西亚" tvg-name="天映马来西亚" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/typd.png" group-title="港·澳·海外",天映馬來西亞
 https://cdn.qd.je/163189/typd2
 #EXTINF:-1 tvg-id="TVB PLUS" tvg-name="TVB PLUS" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/TVB%20Plus.png" group-title="港·澳·海外",TVBPLUS
 https://cdn.qd.je/163189/tvbpvtt
@@ -662,7 +662,7 @@ https://cdn.qd.je/163189/lxsd
 https://cdn.qd.je/163189/dsdy
 #EXTINF:-1 tvg-id="东森洋片" tvg-name="东森洋片" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/东森洋片.png" group-title="台灣",东森洋片
 https://cdn.qd.je/163189/dsyp
-#EXTINF:-1 tvg-id="DreamWorks 动画梦工厂" tvg-name="DreamWorks 动画梦工厂" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
+#EXTINF:-1 tvg-id="DreamWorks 梦工厂动画" tvg-name="DreamWorks 梦工厂动画" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
 https://cdn.qd.je/163189/dreamworks
 #EXTINF:-1 tvg-id="精选动漫台" tvg-name="精选动漫台" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-live024_mobile.png" group-title="台灣",精選動漫台
 https://cdn.qd.je/163189/jxdmt
@@ -716,7 +716,7 @@ https://ha.msbot.dpdns.org/4gtv_api.php?id=11
 https://ha.msbot.dpdns.org/4gtv_api.php?id=219
 #EXTINF:-1 tvg-id="尼克儿童频道" tvg-name="尼克儿童频道" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/尼克动画(台湾).png" group-title="台灣",尼克兒童頻道
 https://ha.msbot.dpdns.org/4gtv_api.php?id=185
-#EXTINF:-1 tvg-id="DreamWorks 动画梦工厂" tvg-name="DreamWorks 动画梦工厂" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
+#EXTINF:-1 tvg-id="DreamWorks 梦工厂动画" tvg-name="DreamWorks 梦工厂动画" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
 https://ha.msbot.dpdns.org/4gtv_api.php?id=282
 #EXTINF:-1 tvg-id="靖天卡通台" tvg-name="靖天卡通台" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/靖天卡通.png" group-title="台灣",靖天卡通
 https://ha.msbot.dpdns.org/4gtv_api.php?id=15
@@ -1008,7 +1008,7 @@ https://4gtv.tvbjack.ggff.net/?id=490
 https://4gtv.tvbjack.ggff.net/?id=219
 #EXTINF:-1 tvg-id="尼克儿童频道" tvg-name="尼克儿童频道" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/尼克动画(台湾).png" group-title="台灣",尼克兒童頻道
 https://4gtv.tvbjack.ggff.net/?id=185
-#EXTINF:-1 tvg-id="DreamWorks 动画梦工厂" tvg-name="DreamWorks 动画梦工厂" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
+#EXTINF:-1 tvg-id="DreamWorks 梦工厂动画" tvg-name="DreamWorks 梦工厂动画" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
 https://4gtv.tvbjack.ggff.net/?id=282
 #EXTINF:-1 tvg-id="靖天卡通台" tvg-name="靖天卡通台" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/靖天卡通.png" group-title="台灣",靖天卡通
 https://4gtv.tvbjack.ggff.net/?id=15
@@ -1248,7 +1248,7 @@ https://4g.158.qzz.io/163189/dwxpd
 https://4g.158.qzz.io/163189/nickjr
 #EXTINF:-1 tvg-id="尼克儿童频道" tvg-name="尼克儿童频道" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/尼克动画(台湾).png" group-title="台灣",尼克兒童頻道
 https://4g.158.qzz.io/163189/nick
-#EXTINF:-1 tvg-id="DreamWorks 动画梦工厂" tvg-name="DreamWorks 动画梦工厂" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
+#EXTINF:-1 tvg-id="DreamWorks 梦工厂动画" tvg-name="DreamWorks 梦工厂动画" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Dreamworks((台湾).png" group-title="台灣",DreamWorks 夢工廠動畫
 https://4g.158.qzz.io/163189/dreamworks
 #EXTINF:-1 tvg-id="靖天卡通台" tvg-name="靖天卡通台" tvg-logo="https://cdn.gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/靖天卡通.png" group-title="台灣",靖天卡通
 https://4g.158.qzz.io/163189/jtktt
