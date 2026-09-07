@@ -233,6 +233,8 @@ http://111.20.33.93/PLTV/88888888/224/3221225767/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/东南卫视.png" group-title="卫视",东南卫视
 http://111.20.33.93/PLTV/88888888/224/3221225766/index.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/江西卫视.png" group-title="卫视",江西卫视
+http://111.20.33.93/PLTV/88888893/224/3221227203/index.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/江西卫视.png" group-title="卫视",江西卫视
 http://111.20.33.93/PLTV/88888888/224/3221225764/index.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN/广西卫视.png" group-title="卫视",广西卫视
 http://111.20.33.93/PLTV/88888888/224/3221225770/index.m3u8
