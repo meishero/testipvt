@@ -133,10 +133,10 @@
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/凤凰中文.png" group-title="港·澳·海外",鳳凰中文 
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/凤凰香港.png" group-title="港·澳·海外",鳳凰香港 
 #EXTINF:-1 tvg-id="NOW新闻台" tvg-name="NOW新闻" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/NOW新闻台.png" group-title="港·澳·海外",NOW新聞台 
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB新闻台.png" group-title="港·澳·海外",TVB無線新聞台 
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB新闻台.png" group-title="港·澳·海外",TVB無線新聞台 
 #EXTINF:-1 tvg-id="无线财经台" tvg-name="无线财经台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB无线财经台.png" group-title="港·澳·海外",TVB無線財經台
-#EXTINF:-1 tvg-id="娱乐新闻台" tvg-name="娱乐新闻" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB娱乐新闻台.png" group-title="港·澳·海外",TVB娛樂新聞 台
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台4K" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB翡翠台.png" group-title="港·澳·海外",翡翠台4K 
+#EXTINF:-1 tvg-id="娱乐新闻台" tvg-name="娱乐新闻台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB娱乐新闻台.png" group-title="港·澳·海外",TVB娛樂新聞 台
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB翡翠台.png" group-title="港·澳·海外",翡翠台4K 
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB翡翠台.png" group-title="港·澳·海外",TVB翡翠台 
 #EXTINF:-1 tvg-id="TVB PLUS" tvg-name="TVB PLUS" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB%20Plus.png" group-title="港·澳·海外",TVBPLUS 
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/TVB明珠台.png" group-title="港·澳·海外",TVB明珠台 
@@ -155,7 +155,7 @@
 #EXTINF:-1 tvg-id="HOY77" tvg-name="HOY77" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/HOY77电视.png" group-title="港·澳·海外",HOY TV 
 #EXTINF:-1 tvg-id="HOY78" tvg-name="HOY78" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/HOY78资讯.png" group-title="港·澳·海外",HOY78資訊台 
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/ViuTV.png" group-title="港·澳·海外",VIUTV 
-#EXTINF:-1 tvg-id="VIUTVSIX" tvg-name="VIUTV6" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/ViuTV6.png" group-title="港·澳·海外",VIUTV6 
+#EXTINF:-1 tvg-id="VIUTVSIX" tvg-name="VIUTVSIX" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/ViuTV6.png" group-title="港·澳·海外",VIUTV6 
 #EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/RTHK31.png" group-title="港·澳·海外",RTHK31 
 #EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/RTHK32.png" group-title="港·澳·海外",RTHK32 
 #EXTINF:-1 tvg-id="RTHK33" tvg-name="RTHK33" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/RTHK33.png" group-title="港·澳·海外",RTHK33 
@@ -209,9 +209,9 @@
 #EXTINF:-1 tvg-id="澳视莲花" tvg-name="澳视莲花" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/澳门莲花.png" group-title="港·澳·海外",澳門蓮花 
 #EXTINF:-1 tvg-id="澳视综艺" tvg-name="澳视综艺" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/澳门综艺.png" group-title="港·澳·海外",澳門綜藝 
 #EXTINF:-1 tvg-id="澳视体育" tvg-name="澳视体育" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLOGO/logo/CNHK/澳门体育.png" group-title="港·澳·海外",澳門體育 
-#EXTINF:-1 tvg-id="channel 5" tvg-name="channel5" tvg-logo="https://upload.112114.xyz/logo/channel5hd.png" group-title="港·澳·海外",channel 5(新加坡) 
-#EXTINF:-1 tvg-id="channel 8" tvg-name="channel8" tvg-logo="https://upload.112114.xyz/logo/channel8.png" group-title="港·澳·海外",channel 8(新加坡) 
-#EXTINF:-1 tvg-id="channel U" tvg-name="channelu" tvg-logo="https://upload.112114.xyz/logo/channelu.png" group-title="港·澳·海外",channel u(新加坡) 
+#EXTINF:-1 tvg-id="channel 5" tvg-name="channel 5" tvg-logo="https://upload.112114.xyz/logo/channel5hd.png" group-title="港·澳·海外",channel 5(新加坡) 
+#EXTINF:-1 tvg-id="channel 8" tvg-name="channel 8" tvg-logo="https://upload.112114.xyz/logo/channel8.png" group-title="港·澳·海外",channel 8(新加坡) 
+#EXTINF:-1 tvg-id="channel U" tvg-name="channel U" tvg-logo="https://upload.112114.xyz/logo/channelu.png" group-title="港·澳·海外",channel u(新加坡) 
 #EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="https://upload.112114.xyz/logo/AstroAOD.png" group-title="港·澳·海外",AstroAOD(馬來西亞) 
 #EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="https://upload.112114.xyz/logo/AstroAEC.png" group-title="港·澳·海外",AstroAEC(馬來西亞) 
 #EXTINF:-1 tvg-id="Astro欢喜台" tvg-name="Astro欢喜台" tvg-logo="https://upload.112114.xyz/logo/Astro欢喜台.png" group-title="港·澳·海外",Astro歡喜(馬來西亞) 

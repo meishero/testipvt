@@ -392,7 +392,7 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/stream5/streamPlay
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/stream5/streamPlaylist.m3u8
 
 #来自JULI https://cdn.qd.je/live.m3u
-#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台4K" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB翡翠台.png" group-title="港·澳·海外",翡翠台4K
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB翡翠台.png" group-title="港·澳·海外",翡翠台4K
 https://cdn.qd.je/163189/fct4k
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/凤凰资讯.png" group-title="港·澳·海外",凤凰资讯
 https://cdn.qd.je/163189/fhzx
@@ -422,7 +422,7 @@ https://cdn.qd.je/163189/rthk31
 https://cdn.qd.je/163189/rthk32
 #EXTINF:-1 tvg-id="VIUTV" tvg-name="VIUTV" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/ViuTV.png" group-title="港·澳·海外",VIUTV
 https://cdn.qd.je/163189/viu
-#EXTINF:-1 tvg-id="VIUTVSIX" tvg-name="VIUTV6" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/ViuTV6.png" group-title="港·澳·海外",VIUTV6
+#EXTINF:-1 tvg-id="VIUTVSIX" tvg-name="VIUTVSIX" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/ViuTV6.png" group-title="港·澳·海外",VIUTV6
 https://cdn.qd.je/163189/viu6
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB翡翠台.png" group-title="港·澳·海外",TVB翡翠台
 https://cdn.qd.je/163189/fctvtt
@@ -442,9 +442,9 @@ https://cdn.qd.je/163189/yzwx
 https://cdn.qd.je/163189/tvbp
 #EXTINF:-1 tvg-id="TVB PLUS" tvg-name="TVB PLUS" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB%20Plus.png" group-title="港·澳·海外",TVBPLUS
 https://cdn.qd.je/163189/tvbp2
-#EXTINF:-1 tvg-id="娱乐新闻台" tvg-name="娱乐新闻" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB娱乐新闻台.png" group-title="港·澳·海外",TVB娛樂新聞台
+#EXTINF:-1 tvg-id="娱乐新闻台" tvg-name="娱乐新闻台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB娱乐新闻台.png" group-title="港·澳·海外",TVB娛樂新聞台
 https://cdn.qd.je/163189/ylxw
-#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB新闻台.png" group-title="港·澳·海外",TVB無綫新聞台
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB新闻台.png" group-title="港·澳·海外",TVB無綫新聞台
 https://cdn.qd.je/163189/wxxw
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://cdn.jsdelivr.net/gh/samkolau/TVLogo/logo/CNHK/TVB明珠台.png" group-title="港·澳·海外",TVB明珠台
 https://cdn.qd.je/163189/mztvtt
@@ -484,11 +484,11 @@ https://cdn.qd.je/163189/amzy
 https://cdn.qd.je/163189/amty
 #EXTINF:-1 tvg-id="八度空间" tvg-name="八度空间" tvg-logo="https://upload.112114.xyz/logo/八度空间.png" group-title="港·澳·海外",八度空間(馬來西亞)
 https://cdn.qd.je/163189/8tv
-#EXTINF:-1 tvg-id="channel 5" tvg-name="channel5" tvg-logo="https://upload.112114.xyz/logo/channel5hd.png" group-title="港·澳·海外",channel 5(新加坡)
+#EXTINF:-1 tvg-id="channel 5" tvg-name="channel 5" tvg-logo="https://upload.112114.xyz/logo/channel5hd.png" group-title="港·澳·海外",channel 5(新加坡)
 https://cdn.qd.je/163189/ch5
-#EXTINF:-1 tvg-id="channel 8" tvg-name="channel8" tvg-logo="https://upload.112114.xyz/logo/channel8.png" group-title="港·澳·海外",channel 8(新加坡)
+#EXTINF:-1 tvg-id="channel 8" tvg-name="channel 8" tvg-logo="https://upload.112114.xyz/logo/channel8.png" group-title="港·澳·海外",channel 8(新加坡)
 https://cdn.qd.je/163189/ch8
-#EXTINF:-1 tvg-id="channel U" tvg-name="channelu" tvg-logo="https://upload.112114.xyz/logo/channelu.png" group-title="港·澳·海外",channel u(新加坡)
+#EXTINF:-1 tvg-id="channel U" tvg-name="channel U" tvg-logo="https://upload.112114.xyz/logo/channelu.png" group-title="港·澳·海外",channel u(新加坡)
 https://cdn.qd.je/163189/chu
 #EXTINF:-1 tvg-id="天映经典" tvg-name="天映经典" tvg-logo="https://cdn.jsdelivr.net/gh/wanglindl/TVLogo/img/tyjdpd.png" group-title="港·澳·海外",天映經典
 https://cdn.qd.je/163189/ccm
