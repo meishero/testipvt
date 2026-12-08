@@ -2,6 +2,8 @@
 
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV4K.png" group-title="央视",CCTV4K
 http://111.20.33.93/PLTV/88888893/224/3221227140/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV4K.png" group-title="央视",CCTV4K
+http://111.20.33.93/PLTV/88888893/224/3221226012/index.m3u8
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV1.png" group-title="央视",CCTV-1 综合
 http://111.20.33.93/PLTV/88888888/224/3221225804/index.m3u8
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV1.png" group-title="央视",CCTV-1 综合
@@ -18,6 +20,8 @@ http://111.20.33.93/PLTV/88888893/224/3221227067/index.m3u8
 http://111.20.33.93/PLTV/88888893/224/3221226191/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV4.png" group-title="央视",CCTV-4 中文国际
 http://111.20.33.93/PLTV/88888888/224/3221225781/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV5.png" group-title="央视",CCTV-5 体育
+http://111.20.33.93/PLTV/88888893/224/3221226010/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV5.png" group-title="央视",CCTV-5 体育
 http://111.20.33.93/PLTV/88888893/224/3221226395/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV5.png" group-title="央视",CCTV-5 体育
@@ -64,7 +68,8 @@ http://111.20.33.93/PLTV/88888893/224/3221226193/index.m3u8
 http://111.20.33.93/PLTV/88888888/224/3221225784/index.m3u8
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV15.png" group-title="央视",CCTV-15 音乐
 http://111.20.33.93/PLTV/88888888/224/3221225785/index.m3u8
-##EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV16.png" group-title="央视",CCTV-16 奥林匹克4K
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV16.png" group-title="央视",CCTV-16 奥林匹克4K
+http://111.20.33.93/PLTV/88888893/224/3221226011/index.m3u8
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV16.png" group-title="央视",CCTV-16 奥林匹克
 http://111.20.33.93/PLTV/88888893/224/3221226921/index.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/CCTV17.png" group-title="央视",CCTV-17 农业农村
@@ -192,14 +197,10 @@ http://111.20.33.93/PLTV/88888888/224/3221225771/index.m3u8
 http://111.20.33.93/PLTV/88888893/224/3221226203/index.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/安徽卫视.png" group-title="卫视",安徽卫视
 http://111.20.33.93/PLTV/88888888/224/3221225773/index.m3u8
-#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/天津卫视.png" group-title="卫视",天津卫视4K
-http://111.20.33.93/PLTV/88888893/224/3221226380/index.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/天津卫视.png" group-title="卫视",天津卫视
 http://111.20.33.93/PLTV/88888893/224/3221226204/index.m3u8
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/天津卫视.png" group-title="卫视",天津卫视
 http://111.20.33.93/PLTV/88888888/224/3221225765/index.m3u8
-#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/重庆卫视.png" group-title="卫视",重庆卫视4K
-http://111.20.33.93/PLTV/88888893/224/3221226012/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/重庆卫视.png" group-title="卫视",重庆卫视
 http://111.20.33.93/PLTV/88888893/224/3221226202/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/重庆卫视.png" group-title="卫视",重庆卫视
@@ -208,8 +209,6 @@ http://111.20.33.93/PLTV/88888888/224/3221225791/index.m3u8
 #第三梯队：区域性强或有特色的卫视
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/黑龙江卫视.png" group-title="卫视",黑龙江卫视
 http://111.20.33.93/PLTV/88888888/224/3221225802/index.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/辽宁卫视.png" group-title="卫视",辽宁卫视4K
-http://111.20.33.93/PLTV/88888893/224/3221226011/index.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/辽宁卫视.png" group-title="卫视",辽宁卫视
 http://111.20.33.93/PLTV/88888893/224/3221226201/index.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/辽宁卫视.png" group-title="卫视",辽宁卫视
@@ -233,8 +232,6 @@ http://111.20.33.93/PLTV/88888893/224/3221227198/index.m3u8
 http://111.20.33.93/PLTV/88888888/224/3221225767/index.m3u8
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/东南卫视.png" group-title="卫视",东南卫视
 http://111.20.33.93/PLTV/88888888/224/3221225766/index.m3u8
-#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/江西卫视.png" group-title="卫视",江西卫视4K
-http://111.20.33.93/PLTV/88888893/224/3221226226/index.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/江西卫视.png" group-title="卫视",江西卫视
 http://111.20.33.93/PLTV/88888893/224/3221227203/index.m3u8
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/江西卫视.png" group-title="卫视",江西卫视
@@ -253,8 +250,6 @@ http://111.20.33.93/PLTV/88888888/224/3221225792/index.m3u8
 http://111.20.33.93/PLTV/88888893/224/3221227195/index.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/云南卫视.png" group-title="卫视",云南卫视
 http://111.20.33.93/PLTV/88888888/224/3221225751/index.m3u8
-#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/贵州卫视.png" group-title="卫视",贵州卫视4K
-http://111.20.33.93/PLTV/88888893/224/3221226010/index.m3u8
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/贵州卫视.png" group-title="卫视",贵州卫视
 http://111.20.33.93/PLTV/88888888/224/3221225793/index.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CN/海南卫视.png" group-title="卫视",海南卫视
@@ -368,8 +363,8 @@ http://111.20.33.93/PLTV/88888893/224/3221226374/index.m3u8
 http://111.20.33.93/PLTV/88888893/224/3221226375/index.m3u8
 #EXTINF:-1 tvg-id="铜川综合" tvg-name="铜川综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/铜川综合.png" group-title="陕西",铜川综合
 http://111.20.33.93/PLTV/88888893/224/3221226379/index.m3u8
-##EXTINF:-1 tvg-id="铜川公共" tvg-name="铜川公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/铜川公共.png" group-title="陕西",铜川公共
-
+#EXTINF:-1 tvg-id="铜川公共" tvg-name="铜川公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/vircloud/TVLogo/HEAD/铜川公共.png" group-title="陕西",铜川公共
+http://111.20.33.93/PLTV/88888893/224/3221226380/index.m3u8
 
 
 
@@ -1819,8 +1814,8 @@ http://101.35.240.114:88/live.php?id=重温经典
 http://111.20.33.93/PLTV/88888888/224/3221225753/index.m3u8
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CET/CETV2.png" group-title="教育·少儿·动画",CETV-2 教育教学
 http://111.20.33.93/PLTV/88888888/224/3221225756/index.m3u8
-##EXTINF:-1 tvg-id="CETV3" tvg-name="CETV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CET/CETV3.png" group-title="教育·少儿·动画",CETV-3 北京地面
-
+#EXTINF:-1 tvg-id="CETV3" tvg-name="CETV3" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CET/CETV3.png" group-title="教育·少儿·动画",CETV-3 
+http://111.20.33.93/PLTV/88888893/224/3221226226/index.m3u8
 #EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CET/CETV4.png" group-title="教育·少儿·动画",CETV-4 职业教育
 http://111.20.33.93/PLTV/88888893/224/3221226225/index.m3u8
 #EXTINF:-1 tvg-id="早期教育" tvg-name="早期教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/samkolau/TVLogo/HEAD/logo/CET/CETV早期教育.png" group-title="教育·少儿·动画",CETV-早期教育
